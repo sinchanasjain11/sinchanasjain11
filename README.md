@@ -13,9 +13,9 @@
 
 - 💬 Ask me about **HTML, CSS, JavaScript, Python, Java, and C#**
     
-- ⚡ Understanding the basics of cloud Architecture!!
+- ⚡ Understanding the basics of Cyber Security!!
 
-- 🚀 Learning cloud security essentials!! 
+- 🚀 Learning Cyber security essentials!! 
 
 ---
 
