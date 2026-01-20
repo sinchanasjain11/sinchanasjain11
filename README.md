@@ -4,7 +4,7 @@
 ---
 <div align="left">
 
-  <img src="[[https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif](https://i.pinimg.com/564x/b5/bf/dd/b5bfddfb10fa15d1e77e37dfff5159b1.jpg](https://i.pinimg.com/564x/b5/bf/dd/b5bfddfb10fa15d1e77e37dfff5159b1.jpg))" width="200" />
+  <img src="https://img.freepik.com/premium-vector/drawing-woman-working-computer-with-potted-plant-corner_1187092-43951.jpg" width="200" />
 </div>
 
 ### 🌟 About Me
