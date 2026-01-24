@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sinchana S  Jain  </h1>
+<h1 align="center">Hi 👋, I'm Sinchana S </h1>
 <h3 align="center">🚀 Aspiring Cyber Security Student</h3>
 
 ---
